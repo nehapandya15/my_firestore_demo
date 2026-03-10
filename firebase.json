@@ -1,0 +1,42 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "meditation-7ea3b",
+          "appId": "1:1050020837276:android:3ea9255ec501f69df0ba59",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "meditation-7ea3b",
+          "configurations": {
+            "android": "1:1050020837276:android:3ea9255ec501f69df0ba59",
+            "ios": "1:1050020837276:ios:4457e085ef979972f0ba59",
+            "macos": "1:1050020837276:ios:4457e085ef979972f0ba59",
+            "web": "1:1050020837276:web:1382f79d869e867df0ba59",
+            "windows": "1:1050020837276:web:418bc7be54822da7f0ba59"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}
